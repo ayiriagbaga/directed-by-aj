@@ -1,0 +1,283 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  background: #0d0d0d;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 6%;
+  background: #111111;
+  border-bottom: 1px solid #333333;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: bold;
+}
+
+.brand img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav a:hover {
+  color: #c0c0c0;
+}
+
+.book-btn,
+.primary-btn {
+  background: #ffffff;
+  color: #111111;
+  border-radius: 6px;
+  padding: 12px 20px;
+  font-weight: bold;
+}
+
+.primary-btn {
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.primary-btn:hover,
+.book-btn:hover {
+  background: #c0c0c0;
+  color: #111111;
+}
+
+.menu-btn {
+  display: none;
+  background: transparent;
+  color: white;
+  border: none;
+  font-size: 26px;
+}
+
+.hero {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  padding: 8%;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.85), rgba(0,0,0,.25)),
+    url("../assets/images/wedding-01.jpg") center 35% / cover;
+}
+.hero h1 {
+  font-size: clamp(3rem, 8vw, 7rem);
+  line-height: 1.1;
+  margin: 16px 0;
+}
+
+.eyebrow {
+  color: #c0c0c0;
+  font-size: .8rem;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.tagline {
+  font-size: clamp(1.2rem, 3vw, 2rem);
+}
+
+.section {
+  padding: 70px 6%;
+  border-bottom: 1px solid #292929;
+}
+
+h2 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  margin: 8px 0 16px;
+  line-height: 1.2;
+}
+
+.section-text {
+  color: #b3b3b3;
+  max-width: 700px;
+  margin-bottom: 24px;
+}
+
+.gallery,
+.films-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.photo,
+.film {
+  overflow: hidden;
+  background: #1c1c1c;
+  border-radius: 10px;
+  color: white;
+  border: 1px solid #333333;
+}
+
+.photo {
+  padding: 0;
+  text-align: left;
+}
+
+.photo img {
+  width: 100%;
+  height: 320px;
+  display: block;
+  object-fit: cover;
+  transition: transform .3s ease;
+}
+
+.photo:hover img {
+  transform: scale(1.04);
+}
+
+.photo span,
+.film h3 {
+  display: block;
+  padding: 15px;
+}
+
+.films-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.film video {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  background: black;
+}
+
+.contact {
+  text-align: center;
+  background: #181818;
+}
+
+.contact .section-text {
+  margin: 0 auto 10px;
+}
+
+#contact-note {
+  color: #b3b3b3;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #b3b3b3;
+}
+
+#lightbox {
+  background: #111;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 10px;
+  max-width: 95vw;
+  max-height: 95vh;
+  padding: 10px;
+}
+
+#lightbox::backdrop {
+  background: rgba(0,0,0,.85);
+}
+
+#large-photo {
+  display: block;
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+}
+
+#close-lightbox {
+  display: block;
+  margin: 0 0 8px auto;
+  background: #222;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+}
+
+@media (max-width: 768px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #111;
+    padding: 20px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+
+  .gallery,
+  .films-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 65vh;
+  }
+
+  .section {
+    padding: 45px 5%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .photo img {
+    transition: none;
+  }
+}

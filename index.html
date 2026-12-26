@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Directed by AJ | Photography & Videography</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <a href="#home" class="brand">
+      <img src="css/assets/images/logo.jpg" alt="Directed by AJ logo">
+      <span>Directed by AJ</span>
+    </a>
+
+    <button class="menu-btn" aria-label="Toggle navigation"
+      aria-expanded="false" aria-controls="nav">
+      ☰
+    </button>
+
+    <nav id="nav" class="nav">
+      <a href="#home">Home</a>p
+      <a href="#portfolio">Portfolio</a>
+      <a href="#films">Films</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="book-btn">Book a Session</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">PHOTOGRAPHY & VIDEOGRAPHY</p>
+        <h1>Directed by AJ</h1>
+        <p class="tagline">Where Vision Meets Visual</p>
+        <a href="#portfolio" class="primary-btn">Explore Portfolio ↓</a>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section">
+      <p class="eyebrow">SELECTED WORK</p>
+      <h2>Photography Portfolio</h2>
+      <p class="section-text">Moments captured with detail and emotion.</p>
+
+      <div class="gallery">
+        <button class="photo">
+          <img src="css/assets/images/wedding-01.jpg"
+            alt="Black and white wedding portrait">
+          <span>Wedding Portrait</span>
+        </button>
+
+        <button class="photo">
+          <img src="css/assets/images/wedding-02.jpg"
+            alt="Colour wedding portrait">
+          <span>Wedding Moments</span>
+        </button>
+
+        <button class="photo">
+          <img src="css/assets/images/wedding-03.jpg"
+            alt="Wedding bouquet and rings">
+          <span>Wedding Details</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="films" class="section">
+      <p class="eyebrow">MOTION STORIES</p>
+      <h2>Featured Films</h2>
+
+      <div class="films-grid">
+        <article class="film">
+          <video controls preload="metadata">
+            <source src="css/assets/videos/film-01.mp4" type="video/mp4">
+          </video>
+          <h3>Film 01</h3>
+        </article>
+
+        <article class="film">
+          <video controls preload="metadata">
+            <source src="css/assets/videos/film-02.mp4" type="video/mp4">
+          </video>
+          <h3>Film 02</h3>
+        </article>
+
+        <article class="film">
+          <video controls preload="metadata">
+            <source src="css/assets/videos/film-03.mp4" type="video/mp4">
+          </video>
+          <h3>Film 03</h3>
+        </article>
+
+        <article class="film">
+          <video controls preload="metadata">
+            <source src="css/assets/videos/film-04.mp4" type="video/mp4">
+          </video>
+          <h3>Film 04</h3>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <p class="eyebrow">THE CREATIVE</p>
+      <h2>About AJ</h2>
+      <p class="section-text">
+        Directed by AJ is a photography and videography brand
+        focused on capturing real moments with a cinematic touch.
+        From weddings to portraits and events, AJ brings creativity,
+        care, and attention to detail to every shoot.
+      </p>
+    </section>
+
+    <section id="contact" class="section contact">
+      <p class="eyebrow">LET'S CREATE</p>
+      <h2>Book a Session</h2>
+      <p class="section-text">
+        Have a shoot in mind? Get in touch to discuss your project.
+      </p>
+      <a id="email-link" class="primary-btn" hidden>Email AJ</a>
+      <a id="whatsapp-link" class="primary-btn" hidden
+        target="_blank" rel="noopener noreferrer">WhatsApp AJ</a>
+      <p id="contact-note">Booking details coming soon.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Directed by AJ</p>
+    <p>Where Vision Meets Visual</p>
+  </footer>
+
+  <dialog id="lightbox">
+    <button id="close-lightbox" aria-label="Close photo">✕</button>
+    <img id="large-photo" alt="">
+  </dialog>
+
+</body>
+</html>
